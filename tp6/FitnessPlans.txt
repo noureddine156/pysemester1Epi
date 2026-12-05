@@ -1,0 +1,3 @@
+WeightLoss;Lena;Cardio|Nutrition;False
+Strength;Noah;Weights;True
+Mobility;Ava;Stretching|Pilates;True
